@@ -1,0 +1,16 @@
+# Зависимости для работы ТОЛЬКО с приватными ключами
+
+# auto-metamask - автоматизация MetaMask
+auto-metamask==0.1.4
+
+# Selenium - браузерная автоматизация
+selenium==4.15.2
+
+# WebDriver Manager - автозагрузка ChromeDriver
+webdriver-manager==4.0.1
+
+# eth-account - работа с приватными ключами и адресами
+eth-account==0.10.0
+
+# Web3 - для валидации ключей
+web3==6.11.3
